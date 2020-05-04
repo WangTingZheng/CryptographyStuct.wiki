@@ -1,7 +1,5 @@
 # CryptographyStuct
 
-For CryptographyStuct 1.1.7
-
 如果你需要查看历史版本的文档，你可以运行下面的命令：
 
 ```
